@@ -43,6 +43,7 @@ The following is a list of variables that are not decided by the hull body:
 
 ## 4 Safety precautions
     Aside from the second O-ring, an extra safety measure was taken by adding an a Schrader air valve to the end cap that does not have electrical connections. This valve will allow the team to pressurize the inside of the hull, to impede water from entering the hull in the event of a leak.
-The valve used is: 
+The valve used is a Brass Air Fill Valve, Straight, 1/8 NPT, 15/16" Overall Length, part number 8063K33 from McMaster-Carr.
 
 ## 5 Handles
+    The handles are copies of the fastening extrusions, but without the fastening holes through them.
