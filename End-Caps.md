@@ -41,7 +41,7 @@ With a limited knowledge about electrical connectors or where our electrical con
     1 8 pin connector for computer ethernet
     1 4 pin connector for kill switch  
 
-    And thus the following female connectors were ordered from SEACON with respective dummy male connectors:  
+    *** And thus the following female connectors were ordered from SEACON with respective dummy male connectors:  
 
     MC - BH - 8
     MC - BH - 4
