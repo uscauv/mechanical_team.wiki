@@ -41,13 +41,13 @@ With a limited knowledge about electrical connectors or where our electrical con
     1 8 pin connector for computer ethernet
     1 4 pin connector for kill switch  
 
-    *** And thus the following female connectors were ordered from SEACON with respective dummy male connectors:  
+And thus the following female connectors were ordered from SEACON with respective dummy male connectors:  
 
     MC - BH - 8
     MC - BH - 4
     MC - BH - 2/12  
 
-    The cables themselves have not yet been ordered.
+The cables themselves have not yet been ordered.
 
 ## Safety precautions
 Aside from the second O-ring, an extra safety measure was taken by adding an a Schrader air valve to the end cap that does not have electrical connections. This valve will allow the team to pressurize the inside of the hull, to impede water from entering the hull in the event of a leak.
