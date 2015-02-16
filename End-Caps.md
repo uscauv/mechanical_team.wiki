@@ -22,15 +22,18 @@ The thickness of the flat plate (where the electrical connections will be) was d
     P = P0 + h * dP/dh  
 
 Where P is the pressure experienced at some depth, h, and P0 is the initial pressure, or 14.5 psi. At 38' the pressure will be 31.2 psi. Accounting for a factor of safety of 3.5 (commonly used for pressure vessels) the pressure designed for was 109.2 psi, or 752.9 kPa.
-    Then, assuming the end cap to be a circular plate, the thickness was calculated from the following equation listed on roymech.co.uk:
-    Sm = 3(3 + nu)Pr^2/(8t^2)
+    Then, assuming the end cap to be a circular plate, the thickness was calculated from the following equation listed on roymech.co.uk:  
+
+    Sm = 3(3 + nu)Pr^2/(8t^2)  
+
 Sm is the maximum stress, nu is Poisson’s ratio (0.35 for Al 6061), r is the radius of the plate, and t is the thickness. Note that this equation is in SI units. By setting Sm equal to the UTS of the Al used (35 ksi = 241 MPa) the thickness must be at least 5.94 mm or .234". Thus a quarter inch thickness will be used because its an easy dimension to read and machine.
     
 ## Electrical connections and their placement
-With a limited knowledge about electrical connectors or where our electrical connections will be coming from and going to, the easiest placement to design will simply be a grid that leaves enough space between connectors and the walls of the plug for easy installation and removal. The following list of electrical components must be accomadated:
-    3 large power connections (2 for batteries and one for a wall adapter, these are 2 pins each and need to support around 30 amps)
-    3 8-pin connectors for ethernet to the cameras.  
-    3 4 pin connectors for camera power and gpio
+With a limited knowledge about electrical connectors or where our electrical connections will be coming from and going to, the easiest placement to design will simply be a grid that leaves enough space between connectors and the walls of the plug for easy installation and removal. The following list of electrical components must be accomadated:  
+
+    * 3 large power connections (2 for batteries and one for a wall adapter, these are 2 pins each and need to support around 30 amps)
+    * 3 8-pin connectors for ethernet to the cameras.  
+    * 3 4 pin connectors for camera power and gpio
     1 8-pin connector for sensor pod data
     1 4 pin connector for sensor pod power and gpio
     6 2 pin connectors for motors (there is a seacon connector that has all of these combined in one connector)
