@@ -1,3 +1,5 @@
+
+***
 # Purpose
 The end cap attaches to and seals the inner hull of the sub. It protects the electrical components inside from water but also allows them to connect to the sensors and devices outside the hull.
 
