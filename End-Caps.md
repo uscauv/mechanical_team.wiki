@@ -1,5 +1,3 @@
-
-***
 # Purpose
 The end cap attaches to and seals the inner hull of the sub. It protects the electrical components inside from water but also allows them to connect to the sensors and devices outside the hull.
 
@@ -14,14 +12,15 @@ Because the end caps are designed to fit the hull, there are a number of dimensi
 3 O-ring and corresponding gland size
 4 Fastening holes and locations
 
-***
 # Non-Driven Variables
 The following is a list of variables that are not decided by the hull body:
 ## Material
 The end caps will be made of aluminum 6061, because it is highly dependable, easy to machine, and cheap.
 ## Thickness
-The thickness of the flat plate (where the electrical connections will be) was designed to withstand the pressure at the very bottom of the competition pool, which is 38' deep. According to the NOAA “At sea level, the air that surrounds us presses down on our bodies at 14.5 pounds per square inch … For every 33 feet (10.06 meters) you go down, the pressure increases by 14.5 psi." Thus, the pressure at 38' deep was calculated according to the equation:
-    P = P0 + h * dP/dh
+The thickness of the flat plate (where the electrical connections will be) was designed to withstand the pressure at the very bottom of the competition pool, which is 38' deep. According to the NOAA “At sea level, the air that surrounds us presses down on our bodies at 14.5 pounds per square inch … For every 33 feet (10.06 meters) you go down, the pressure increases by 14.5 psi." Thus, the pressure at 38' deep was calculated according to the equation:  
+
+    P = P0 + h * dP/dh  
+
 Where P is the pressure experienced at some depth, h, and P0 is the initial pressure, or 14.5 psi. At 38' the pressure will be 31.2 psi. Accounting for a factor of safety of 3.5 (commonly used for pressure vessels) the pressure designed for was 109.2 psi, or 752.9 kPa.
     Then, assuming the end cap to be a circular plate, the thickness was calculated from the following equation listed on roymech.co.uk:
     Sm = 3(3 + nu)Pr^2/(8t^2)
