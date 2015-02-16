@@ -31,19 +31,22 @@ Sm is the maximum stress, nu is Poisson’s ratio (0.35 for Al 6061), r is the r
 ## Electrical connections and their placement
 With a limited knowledge about electrical connectors or where our electrical connections will be coming from and going to, the easiest placement to design will simply be a grid that leaves enough space between connectors and the walls of the plug for easy installation and removal. The following list of electrical components must be accomadated:  
 
-    * 3 large power connections (2 for batteries and one for a wall adapter, these are 2 pins each and need to support around 30 amps)
-    * 3 8-pin connectors for ethernet to the cameras.  
-    * 3 4 pin connectors for camera power and gpio
+    3 large power connections (2 for batteries and one for a wall adapter, these are 2 pins each and need to support around 30 amps)
+    3 8-pin connectors for ethernet to the cameras.  
+    3 4 pin connectors for camera power and gpio
     1 8-pin connector for sensor pod data
     1 4 pin connector for sensor pod power and gpio
     6 2 pin connectors for motors (there is a seacon connector that has all of these combined in one connector)
     6 2 pin connectors for actuators (this is the same as the motors)
     1 8 pin connector for computer ethernet
-    1 4 pin connector for kill switch
-    And thus the following female connectors were ordered from SEACON with respective dummy male connectors:
+    1 4 pin connector for kill switch  
+
+    And thus the following female connectors were ordered from SEACON with respective dummy male connectors:  
+
     MC - BH - 8
     MC - BH - 4
-    MC - BH - 2/12
+    MC - BH - 2/12  
+
     The cables themselves have not yet been ordered.
 
 ## Safety precautions
