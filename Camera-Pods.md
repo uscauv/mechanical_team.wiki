@@ -1,0 +1,1 @@
+Camera pods were designed with optic function, size, and strength in mind. They are made completely of acrylic (aside from an aluminum mount for the camera itself) and are see-through everywhere. 
