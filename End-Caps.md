@@ -39,6 +39,26 @@ With a limited knowledge about electrical connectors or where our electrical con
     1 8 pin connector for computer ethernet
     1 4 pin connector for kill switch  
 
+Teledyne Oil & Gas offers 50% off the first $1000 of student group purchases, so most electrical connections were ordered from them. From their "Impulse" selection we ordered
+
+    4 micro connector female 8 pin bulkheads
+    2 matching dummy connectors
+    2 matching double ended "in line" connectors (this is the cable)
+
+    6 micro connector female 10 pin bulkheads
+    3 matching dummy connectors
+    3 matching double ended in line connectors
+
+Seacon sells "split" connections which are useful for things like our motors because there are a lot that all require the same type of connection. So from them we ordered
+
+    1 micro split connector female 3/15 pin bulkhead
+    3 feet of cable (single headed) to match
+
+    1 micro connector female 3 pin bulkhead
+    3 feet of cable (also single head) to match
+
+We found enough 4 pin connectors in the Hedco basement not to order any more of those, but they are all also from Teledyne and have virtually the same dimensions as the 8 pin connectors.
+
 ## Safety precautions
 Aside from the second O-ring, an extra safety measure was taken by adding an a Schrader air valve to the end cap that does not have electrical connections. This valve will allow the team to pressurize the inside of the hull, to impede water from entering the hull in the event of a leak.
 
