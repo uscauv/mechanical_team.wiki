@@ -1,10 +1,11 @@
+# Overview
 Camera pods were designed with optic function, size, and strength in mind. They are made completely of acrylic with 3-D printed mounts for the camera and pods. Camera pod re-design this year was focused on smaller, sleeker structure with ease of accessibility of new cameras. Previous design was improved upon and material was changed to make it easy to see leaks or malfunctions.
 
-Materials (for one pod):
+## Materials (for one pod):
 
 
 
-Design Considerations:
+## Design Considerations:
 -	Primary material of the pod is acrylic to allow visibility of camera and no obstruction of view
 -	Silicone O-ring installed in end cap to create water tight seal
 -       O-ring dimensions and groove determined from _______
@@ -19,7 +20,7 @@ Design Considerations:
 -	Current attachments to sub were created with 3D printer since meant to be temporary and light
 -	Camera mount allows rotational movement when sub rolls, but prevents translational movement along length of pod
 
-Possible Improvements:
+## Possible Improvements:
 -	A better attachment could be designed to secure pods to sub, especially with frame re-design
 -	A better camera mount could be designed to secure camera at desired position inside pod
 -	More pods need to be created in case one is damaged or leaks
