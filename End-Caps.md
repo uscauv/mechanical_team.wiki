@@ -9,11 +9,8 @@ To interface between inner electrical components and outside devices the flat fa
 Because the end caps are designed to fit the hull, there are a number of dimensions that must pair with corresponding dimensions of the hull. They are:
 
     1 The diameter of the plug
-
     2 The plug length
-
     3 O-ring and corresponding gland size
-
     4 Fastening holes and locations
 
 # Non-Driven Variables
